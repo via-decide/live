@@ -35,7 +35,7 @@
       }
     },
     "errors": [],
-    "fetched_at": "2026-12-03T02:15:40.230109+00:00",
+    "fetched_at": "2026-12-03T02:59:51.786630+00:00",
     "mcx": {
       "adapter": "mcx-upstox-api-v1",
       "commodities": {
@@ -77,7 +77,7 @@
         "ZINC: ValueError: missing UPSTOX_ACCESS_TOKEN",
         "COPPER: ValueError: missing UPSTOX_ACCESS_TOKEN"
       ],
-      "fetched_at": "2026-12-03T02:15:26.170871+00:00",
+      "fetched_at": "2026-12-03T02:59:38.050338+00:00",
       "instrument_master": {
         "content_type": "application/gzip",
         "http_status": 200,
@@ -131,11 +131,11 @@
         "ZINC: ValueError: Dhan exact MCX FUTCOM contract unavailable for ZINC",
         "COPPER: ValueError: Dhan exact MCX FUTCOM contract unavailable for COPPER"
       ],
-      "fetched_at": "2026-12-03T02:15:27.250927+00:00",
+      "fetched_at": "2026-12-03T02:59:39.134978+00:00",
       "instrument_master": {
         "content_type": "application/octet-stream",
         "http_status": 200,
-        "record_count": 219623,
+        "record_count": 220372,
         "url": "https://images.dhan.co/api-data/api-scrip-master.csv"
       },
       "latest_completed_session": "2026-12-02",
@@ -153,7 +153,7 @@
     "source_type": "licensed_broker_api_cross_verification",
     "verified_count": 0
   },
-  "commit_sha": "0512a9eaa25e6e0527105b8c49af819767ef8920",
+  "commit_sha": "d9d5ae487432e72451dc45479cb4b9cd587897b6",
   "commodities": [
     {
       "commodity": "GOLD",
@@ -187,7 +187,7 @@
   "current_price_source": null,
   "engine_state_model": "EOD_LEVEL_FREEZE_THEN_CURRENT_SESSION_EVALUATION",
   "eod_snapshot_source": null,
-  "generated_at": "2026-12-03T02:15:26.170861+00:00",
+  "generated_at": "2026-12-03T02:59:38.050326+00:00",
   "require_current_session_observation": false,
   "schema_version": "commodity-verdict-audit-v2",
   "source_age_minutes": null,
