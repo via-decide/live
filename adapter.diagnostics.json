@@ -33,7 +33,7 @@
     }
   },
   "errors": [],
-  "fetched_at": "2026-12-03T03:41:21.276249+00:00",
+  "fetched_at": "2026-12-04T04:16:35.138903+00:00",
   "mcx": {
     "adapter": "mcx-upstox-api-v1",
     "commodities": {
@@ -41,31 +41,31 @@
         "checks": {},
         "error": "ValueError: missing UPSTOX_ACCESS_TOKEN",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "CRUDEOIL": {
         "checks": {},
         "error": "ValueError: missing UPSTOX_ACCESS_TOKEN",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "GOLD": {
         "checks": {},
         "error": "ValueError: missing UPSTOX_ACCESS_TOKEN",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "SILVER": {
         "checks": {},
         "error": "ValueError: missing UPSTOX_ACCESS_TOKEN",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "ZINC": {
         "checks": {},
         "error": "ValueError: missing UPSTOX_ACCESS_TOKEN",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       }
     },
     "errors": [
@@ -75,14 +75,14 @@
       "ZINC: ValueError: missing UPSTOX_ACCESS_TOKEN",
       "COPPER: ValueError: missing UPSTOX_ACCESS_TOKEN"
     ],
-    "fetched_at": "2026-12-03T03:41:06.969069+00:00",
+    "fetched_at": "2026-12-04T04:16:22.935437+00:00",
     "instrument_master": {
       "content_type": "application/gzip",
       "http_status": 200,
-      "record_count": 136854,
+      "record_count": 137507,
       "url": "https://assets.upstox.com/market-quote/instruments/exchange/complete.json.gz"
     },
-    "latest_completed_session": "2026-12-02",
+    "latest_completed_session": "2026-12-03",
     "provider": "Upstox",
     "record_count": 0,
     "source_type": "documented_broker_api",
@@ -95,31 +95,31 @@
         "checks": {},
         "error": "ValueError: Dhan exact MCX FUTCOM contract unavailable for COPPER",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "CRUDEOIL": {
         "checks": {},
         "error": "ValueError: Dhan exact MCX FUTCOM contract unavailable for CRUDEOIL",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "GOLD": {
         "checks": {},
         "error": "ValueError: Dhan exact MCX FUTCOM contract unavailable for GOLD",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "SILVER": {
         "checks": {},
         "error": "ValueError: Dhan exact MCX FUTCOM contract unavailable for SILVER",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       },
       "ZINC": {
         "checks": {},
         "error": "ValueError: Dhan exact MCX FUTCOM contract unavailable for ZINC",
         "status": "NOT_RECOMMEND",
-        "trade_date": "2026-12-02"
+        "trade_date": "2026-12-03"
       }
     },
     "errors": [
@@ -129,14 +129,14 @@
       "ZINC: ValueError: Dhan exact MCX FUTCOM contract unavailable for ZINC",
       "COPPER: ValueError: Dhan exact MCX FUTCOM contract unavailable for COPPER"
     ],
-    "fetched_at": "2026-12-03T03:41:08.052096+00:00",
+    "fetched_at": "2026-12-04T04:16:23.820356+00:00",
     "instrument_master": {
       "content_type": "application/octet-stream",
       "http_status": 200,
-      "record_count": 220372,
+      "record_count": 221032,
       "url": "https://images.dhan.co/api-data/api-scrip-master.csv"
     },
-    "latest_completed_session": "2026-12-02",
+    "latest_completed_session": "2026-12-03",
     "provider": "Dhan",
     "record_count": 0,
     "source_type": "documented_broker_api",
