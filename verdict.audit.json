@@ -35,7 +35,7 @@
       }
     },
     "errors": [],
-    "fetched_at": "2026-12-17T10:54:07.965525+00:00",
+    "fetched_at": "2026-12-17T17:10:46.062798+00:00",
     "mcx": {
       "adapter": "mcx-upstox-api-v1",
       "commodities": {
@@ -77,7 +77,7 @@
         "ZINC: ValueError: missing UPSTOX_ACCESS_TOKEN",
         "COPPER: ValueError: missing UPSTOX_ACCESS_TOKEN"
       ],
-      "fetched_at": "2026-12-17T10:53:53.716786+00:00",
+      "fetched_at": "2026-12-17T17:10:34.545004+00:00",
       "instrument_master": {
         "content_type": "application/gzip",
         "http_status": 200,
@@ -131,7 +131,7 @@
         "ZINC: ValueError: Dhan exact MCX FUTCOM contract unavailable for ZINC",
         "COPPER: ValueError: Dhan exact MCX FUTCOM contract unavailable for COPPER"
       ],
-      "fetched_at": "2026-12-17T10:53:54.828766+00:00",
+      "fetched_at": "2026-12-17T17:10:35.453410+00:00",
       "instrument_master": {
         "content_type": "application/octet-stream",
         "http_status": 200,
@@ -153,7 +153,7 @@
     "source_type": "licensed_broker_api_cross_verification",
     "verified_count": 0
   },
-  "commit_sha": "7d73f38a372ed203624ff7d94b28f8785eb3b60e",
+  "commit_sha": "a61da201375cf8fe7f2cbb5a18ec1d4433aefc7f",
   "commodities": [
     {
       "commodity": "GOLD",
@@ -230,7 +230,7 @@
       "ZINC: ValueError: verified frozen EOD contract unavailable",
       "COPPER: ValueError: verified frozen EOD contract unavailable"
     ],
-    "fetched_at": "2026-12-17T10:53:53.716779+00:00",
+    "fetched_at": "2026-12-17T17:10:34.544999+00:00",
     "mode": "licensed_api_exact_frozen_contract_reconciliation",
     "nominated_price_source": "Upstox",
     "providers": [
@@ -250,7 +250,7 @@
   "current_price_source": "/tmp/current-prices.json",
   "engine_state_model": "EOD_LEVEL_FREEZE_THEN_CURRENT_SESSION_EVALUATION",
   "eod_snapshot_source": "/tmp/eod-verified.json",
-  "generated_at": "2026-12-17T10:54:12.943941+00:00",
+  "generated_at": "2026-12-17T17:10:51.233008+00:00",
   "require_current_session_observation": true,
   "schema_version": "commodity-verdict-audit-v2",
   "source_age_minutes": null,

@@ -33,7 +33,7 @@
     }
   },
   "errors": [],
-  "fetched_at": "2026-12-17T10:54:07.965525+00:00",
+  "fetched_at": "2026-12-17T17:10:46.062798+00:00",
   "mcx": {
     "adapter": "mcx-upstox-api-v1",
     "commodities": {
@@ -75,7 +75,7 @@
       "ZINC: ValueError: missing UPSTOX_ACCESS_TOKEN",
       "COPPER: ValueError: missing UPSTOX_ACCESS_TOKEN"
     ],
-    "fetched_at": "2026-12-17T10:53:53.716786+00:00",
+    "fetched_at": "2026-12-17T17:10:34.545004+00:00",
     "instrument_master": {
       "content_type": "application/gzip",
       "http_status": 200,
@@ -129,7 +129,7 @@
       "ZINC: ValueError: Dhan exact MCX FUTCOM contract unavailable for ZINC",
       "COPPER: ValueError: Dhan exact MCX FUTCOM contract unavailable for COPPER"
     ],
-    "fetched_at": "2026-12-17T10:53:54.828766+00:00",
+    "fetched_at": "2026-12-17T17:10:35.453410+00:00",
     "instrument_master": {
       "content_type": "application/octet-stream",
       "http_status": 200,
